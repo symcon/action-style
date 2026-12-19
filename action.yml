@@ -11,7 +11,7 @@ runs:
           php-version: '8.2'
       - run: wget https://cs.symfony.com/download/php-cs-fixer-v3.phar
         shell: bash
-      - run: PHP_CS_FIXER_IGNORE_ENV=1  php php-cs-fixer-v3.phar fix --config=.style/.php-cs-fixer.php -v --dry-run --allow-risky=yes
+      - run: php php-cs-fixer-v3.phar fix --config=.style/.php-cs-fixer.php -v --dry-run --allow-risky=yes
         shell: bash
       - run: |
           if [[ -f ".style/json-check.php" ]]; then
